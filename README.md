@@ -1,7 +1,7 @@
 
   # Untitled
 
-  This is a code bundle for Untitled. The original project is available at https://www.figma.com/design/TLiMnrHLblFxzgfPaSf9OG/Untitled.
+This is the login signup page code.
 
   ## Running the code
 
